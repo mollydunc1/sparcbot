@@ -32,8 +32,8 @@ sparcbot_driver:
       pwm_chip: 0
       pwm_channel: 0
       pwm_frequency_hz: 20000
-      motor_sign: -1
-      encoder_sign: 1
+      motor_sign: 1
+      encoder_sign: -1
 
     right_motor:
       name: right
@@ -44,8 +44,8 @@ sparcbot_driver:
       pwm_chip: 0
       pwm_channel: 1
       pwm_frequency_hz: 20000
-      motor_sign: 1
-      encoder_sign: -1
+      motor_sign: -1
+      encoder_sign: 1
 
 # -----------------------------------------------------------------------------
 # Robot geometry shared by every node (`/**` applies to all nodes).
@@ -76,13 +76,13 @@ wheel_controller:
 
     left:
       kp: 5.0
-      ki: 0.2
+      ki: 0.5
       kd: 0.0
       feedforward:
         forward_static: 0.12
-        forward_velocity_gain: 0.55
+        forward_velocity_gain: 0.58
         reverse_static: 0.12
-        reverse_velocity_gain: 0.55
+        reverse_velocity_gain: 0.58
         forward_breakaway: 0.25
         reverse_breakaway: 0.25
         stopped_velocity_threshold: 0.025
@@ -91,13 +91,13 @@ wheel_controller:
 
     right:
       kp: 5.0
-      ki: 0.2
+      ki: 0.5
       kd: 0.0
       feedforward:
         forward_static: 0.12
-        forward_velocity_gain: 0.55
+        forward_velocity_gain: 0.58
         reverse_static: 0.12
-        reverse_velocity_gain: 0.55
+        reverse_velocity_gain: 0.58
         forward_breakaway: 0.25
         reverse_breakaway: 0.25
         stopped_velocity_threshold: 0.025

@@ -43,7 +43,7 @@ K6 = -3.0
 # Safety
 MAX_LINEAR_M_S = 0.30           # command limits
 MAX_ANGULAR_RAD_S = 2.0
-MAX_POSITION_ERROR_M = 0.30     # stop if the robot is further than this from the reference
+MAX_POSITION_ERROR_M = 0.80     # stop if the robot is further than this from the reference
 ODOM_TIMEOUT_S = 0.5            # stop if /odom is silent for this long
 
 
